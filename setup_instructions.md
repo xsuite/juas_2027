@@ -38,7 +38,7 @@ Run the following commands in your command prompt:
 ```bash
 mamba create -n xsuite_env python=3.14
 ```
-This will pull the required conda packages and set up `conda_env` as a Python 3.14 environment.
+This will pull the required conda packages and set up `xsuite_env` as a Python 3.14 environment.
 
 Once the installation has finished successfully, activate your new environment:
 
